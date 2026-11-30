@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="400"
+   height="300"
+   viewBox="0 0 400 300"
+   version="1.1"
+   id="svg13"
+   sodipodi:docname="validstyle_icon_blue.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs13" />
+  <sodipodi:namedview
+     id="namedview13"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.9"
+     inkscape:cx="188.33333"
+     inkscape:cy="150.55556"
+     inkscape:window-width="1920"
+     inkscape:window-height="1008"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg13" />
+  <rect
+     width="100%"
+     height="100%"
+     fill="#ffffff" fill-opacity="0.5"
+     id="rect1"
+     x="0"
+     y="0" />
+  <g
+     id="g13"
+     transform="translate(-403.53361,-4.4)">
+    <g
+       id="valid"
+       fill="#737372"
+       stroke="#737372"
+       stroke-width="4"
+       stroke-linejoin="miter"
+       stroke-miterlimit="4">
+      <path
+         d="m 545.82201,225 40.2,-104.8 h -18.8 l -29.6,85 -28,-85 h -18.8 l 36.8,104.8 z"
+         id="path1" />
+    </g>
+    <g
+       id="ltslash"
+       fill="#353b3e"
+       stroke="#353b3e"
+       stroke-width="4"
+       stroke-linejoin="miter"
+       stroke-miterlimit="4">
+      <path
+         d="M 625.8,79.2 578.4,229 h 11 L 636.8,79.2 Z"
+         id="path7" />
+    </g>
+    <g
+       id="style"
+       fill="#569cd6"
+       stroke="#569cd6"
+       stroke-width="4"
+       stroke-linejoin="miter"
+       stroke-miterlimit="4">
+      <path
+         d="m 712.86721,149.4 c -0.2,-20.6 -13.8,-32.2 -38,-32.2 -24.4,0 -40.2,12.6 -40.2,32 0,16.4 8.4,24.2 33.2,30.2 l 15.6,3.8 c 11.6,2.8 16.2,7 16.2,14.4 0,10 -9.8,16.6 -24.4,16.6 -9,0 -16.6,-2.6 -20.8,-7 -2.6,-3 -3.8,-6 -4.8,-13.4 h -17.6 c 0.8,24.2 14.4,35.8 41.8,35.8 26.4,0 43.2,-13 43.2,-33.2 0,-15.6 -8.8,-24.2 -29.6,-29.2 l -16,-3.8 c -13.6,-3.2 -19.4,-7.6 -19.4,-15 0,-9.8 8.6,-15.8 22.2,-15.8 13.4,0 20.6,5.8 21,16.8 z"
+         id="path8" />
+    </g>
+  </g>
+</svg>
